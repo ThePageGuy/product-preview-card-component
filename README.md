@@ -30,8 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub]()
-- Live Site URL: [Demo]()
+- Solution URL: [GitHub](https://github.com/ThePageGuy/product-preview-card-component)
+- Live Site URL: [Demo](https://thepageguy.github.io/product-preview-card-component/)
 
 ## My process
 
